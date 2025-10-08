@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customizable Spreadsheet</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Customizable Spreadsheet</h1>
+        
+        <!-- Search Box -->
+        <input type="text" id="searchInput" placeholder="Search for anything..." onkeyup="filterTable()">
+        <p id="resultCount"></p>
+        
+        <!-- Add Data Form -->
+        <div id="formContainer">
+            <h3>Add New Entry</h3>
+            <input type="text" id="nameInput" placeholder="Enter Name">
+            <input type="text" id="emailInput" placeholder="Enter Email">
+            <input type="date" id="dateInput" placeholder="Select Date">
+            <input type="text" id="lunchInput" placeholder="Enter Lunch">
+            <input type="text" id="dinnerInput" placeholder="Enter Dinner">
+            <input type="text" id="phoneInput" placeholder="Enter Phone">
+            <button onclick="addData()">Add Row</button>
+        </div>
+        
+        <!-- Data Table -->
+        <table id="dataTable">
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Email</th>
+                    <th>Date</th>
+                    <th>Lunch</th>
+                    <th>Dinner</th>
+                    <th>Phone</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                <!-- Data will be added here dynamically -->
+            </tbody>
+        </table>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
